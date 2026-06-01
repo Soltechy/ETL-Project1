@@ -1,3 +1,4 @@
 .env
-gasleet_customers.csv
-Gasleet.py
+assets/gasleet_customers.csv
+assets/Gasleet.py
+assets/insight.txt

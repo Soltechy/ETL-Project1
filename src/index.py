@@ -37,19 +37,6 @@ def run_pipeline():
     insert_data(connect, df)
     logging.info("Loading data completed...")
 
-#ANALYSIS AND VISUALIZATION
-    # analysis(df)
-    # logging.info("Analysis complete")
-    #
-    # gasLevel_category(df)
-    # logging.info("Bar chart of Gas Level Categories")
-    #
-    # Top_10_highest_urgency_customers(df)
-    # logging.info("Bar chart of Top 10 highest urgency customers")
-    #
-    # risk_counts_customer(df):
-    # logging.info("Pie chart of Risk vs Safe customers")
-
     return df
 
 run_pipeline()

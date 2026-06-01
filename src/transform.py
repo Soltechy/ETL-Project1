@@ -1,4 +1,6 @@
+# IMPORT LIBRARIES
 import pandas as pd
+from utils import *
 import logging
 
 logging.basicConfig(
@@ -6,22 +8,6 @@ logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
 )
-
-
-                    #FUNCTION
-#CLEAN FUNCTION
-def cleanName(name):
-    return name.strip().title()
-
-
-#ENGINEERING FUNCTION
-def gasLevel_category(tank_percentage):
-    if tank_percentage > 50:
-        return "High"
-    elif tank_percentage >= 20:
-        return "Medium"
-    else:
-        return "Low"
 
 
 #                           MAIN TRANSFORM FUNCTION
@@ -65,8 +51,6 @@ def transform_data(data):
     df['risk_indicator'] = df['tank_percentage'].apply( lambda x: 'True' if x < 20 else 'False' )
 
     logging.info("Transforming data completed.")
-
-    print (df)
 
     return df
 
